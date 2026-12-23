@@ -14,13 +14,7 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
 
 ---
 
-## 📊 Programming Languages
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehanahmaduk65-droid&layout=donut&langs_count=8&hide_border=true&theme=transparent" alt="Programming language distribution" />
-</p>
-
----
 
 ## 🛠️ Tech Stack
 
@@ -49,13 +43,15 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
 
 ### Tools, Platforms & Libraries
 
-**Version Control:** Git · GitHub
+**Version Control:**  Git · GitHub
 
-**Development Environment:** VS Code · Linux
+**Development Environment:**  VS Code · Linux
 
-**Machine Learning Libraries:** TensorFlow · Keras · Scikit-learn
+**Python Libraries:**  NumPy · Pandas · Matplot
 
-**Platforms & Notebooks:** Kaggle · Jupyter Notebook
+**Machine Learning Libraries:**  TensorFlow · Keras · Scikit-learn
+
+**Platforms & Notebooks:**  Kaggle · Jupyter Notebook
 
 
 ## 🚀 Featured Projects
