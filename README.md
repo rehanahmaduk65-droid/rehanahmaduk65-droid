@@ -49,13 +49,14 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
 
 ### Tools, Platforms & Libraries
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter,tensorflow" height="45" alt="Git, GitHub, VS Code, Linux, Jupyter and TensorFlow" />
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" height="45" alt="Kaggle" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" height="45" alt="Keras" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="45" alt="Scikit-learn" />
-</p>
----
+**Version Control:** Git · GitHub
+
+**Development Environment:** VS Code · Linux
+
+**Machine Learning Libraries:** TensorFlow · Keras · Scikit-learn
+
+**Platforms & Notebooks:** Kaggle · Jupyter Notebook
+
 
 ## 🚀 Featured Projects
 
