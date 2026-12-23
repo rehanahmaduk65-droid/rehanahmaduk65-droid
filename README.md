@@ -20,8 +20,6 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehanahmaduk65-droid&layout=donut&langs_count=8&hide_border=true&theme=transparent" alt="Programming language distribution" />
 </p>
 
-*This graph reflects the languages detected in your public GitHub repositories. It is not a measure of your overall programming proficiency.*
-
 ---
 
 ## 🛠️ Tech Stack
@@ -49,14 +47,14 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
 
 `Machine Learning` · `Deep Learning` · `ANN` · `CNN` · `RNN` · `GRU` · `Neural Networks`
 
-### Tools & Platforms
+### Tools, Platforms & Libraries
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git" height="45" alt="Git" />
-  <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter,tensorflow" height="45" alt="Git, GitHub, VS Code, Linux, Jupyter and TensorFlow" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" height="45" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" height="45" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="45" alt="Scikit-learn" />
 </p>
-
 ---
 
 ## 🚀 Featured Projects
@@ -116,8 +114,6 @@ Here are some of the projects I've worked on across AI, software development, al
 - Integrated software algorithms with drone hardware components.
 
 `Python` `A* Algorithm` `Robotics` `Hardware`
-
-> Individual project repository links will be added once the corresponding repositories are finalized.
 
 ---
 
