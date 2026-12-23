@@ -143,7 +143,7 @@ I actively practice Data Structures and Algorithms to improve my problem-solving
 **Senior Coordinator — Manipal Cyber Space Club**
 
 - Coordinated technical activities and student initiatives.
-- Contributed to organizing a national-level hackathon in collaboration with IIT Bhubaneswar.
+- Contributed to organizing a national-level hackathon in collaboration with IIIT Bhubaneswar.
 - Helped organize an event involving 250+ participants over three days.
 - Gained experience in teamwork, event coordination and technical community building.
 
