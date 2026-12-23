@@ -33,7 +33,6 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
   <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java" />
   <img src="https://skillicons.dev/icons?i=c" height="45" alt="C" />
   <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=php" height="45" alt="PHP" />
 </p>
 
 ### Web Development & Databases
@@ -56,7 +55,6 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
   <img src="https://skillicons.dev/icons?i=git" height="45" alt="Git" />
   <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" />
   <img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code" />
-  <img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" />
 </p>
 
 ---
