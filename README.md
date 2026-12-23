@@ -14,21 +14,37 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
 
 ---
 
+## 📊 Programming Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehanahmaduk65-droid&layout=donut&langs_count=8&hide_border=true&theme=transparent" alt="Programming language distribution" />
+</p>
+
+*This graph reflects the languages detected in your public GitHub repositories. It is not a measure of your overall programming proficiency.*
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Programming Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,c,js,php,mysql&theme=dark">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,php,mysql&theme=light" alt="Programming languages">
-</picture>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="45" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=c" height="45" alt="C" />
+  <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=php" height="45" alt="PHP" />
+</p>
 
-### Web Development
+### Web Development & Databases
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=dark">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=light" alt="Web development">
-</picture>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" height="45" alt="CSS3" />
+  <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=php" height="45" alt="PHP" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" />
+</p>
 
 ### AI & Machine Learning
 
@@ -36,10 +52,12 @@ I enjoy working across **Artificial Intelligence, Machine Learning, Deep Learnin
 
 ### Tools & Platforms
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light" alt="Tools and platforms">
-</picture>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" height="45" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" />
+</p>
 
 ---
 
@@ -101,27 +119,21 @@ Here are some of the projects I've worked on across AI, software development, al
 
 `Python` `A* Algorithm` `Robotics` `Hardware`
 
-> Repository links for individual projects will be added once the corresponding repositories are finalized.
+> Individual project repository links will be added once the corresponding repositories are finalized.
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 GitHub Statistics
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rehanahmaduk65-droid&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark">
-  <img src="https://github-readme-stats.vercel.app/api?username=rehanahmaduk65-droid&show_icons=true&include_all_commits=true&hide_border=true&theme=default" height="165" alt="GitHub statistics">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rehanahmaduk65-droid&layout=compact&hide_border=true&theme=github_dark">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehanahmaduk65-droid&layout=compact&hide_border=true&theme=default" height="165" alt="Most used programming languages">
-</picture>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rehanahmaduk65-droid&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" height="165" alt="GitHub statistics" />
+</p>
 
 ### Contribution Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rehanahmaduk65-droid&theme=github-dark&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rehanahmaduk65-droid&theme=github-light&hide_border=true" width="100%" alt="GitHub contribution activity">
-</picture>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rehanahmaduk65-droid&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity" />
+</p>
 
 ---
 
@@ -134,11 +146,6 @@ I actively practice Data Structures and Algorithms to improve my problem-solving
 - Maintaining a collection of Java-based DSA solutions.
 
 **LeetCode Profile:** [View My LeetCode](https://leetcode.com/u/HygVuTVqQD/)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/HygVuTVqQD?theme=dark&font=Baloo&ext=heatmap">
-  <img src="https://leetcard.jacoblin.cool/HygVuTVqQD?theme=light&font=Baloo&ext=heatmap" width="100%" alt="LeetCode statistics">
-</picture>
 
 ---
 
@@ -169,15 +176,14 @@ I'm always interested in connecting with developers, learning new technologies a
 
 <p align="center">
   <a href="https://github.com/rehanahmaduk65-droid">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://leetcode.com/u/HygVuTVqQD/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="mailto:rehanahmaduk65@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- Add your actual LinkedIn URL here -->
 </p>
 
 <p align="center">
@@ -185,5 +191,5 @@ I'm always interested in connecting with developers, learning new technologies a
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rehanahmaduk65-droid&style=flat-square&color=blue" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=rehanahmaduk65-droid&style=flat-square&color=blue" alt="Profile views" />
 </p>
