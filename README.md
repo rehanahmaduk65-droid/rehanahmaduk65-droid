@@ -123,19 +123,7 @@ Here are some of the projects I've worked on across AI, software development, al
 
 ---
 
-## 📈 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rehanahmaduk65-droid&show_icons=true&hide_border=true&theme=transparent" height="180" alt="GitHub Statistics" />
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rehanahmaduk65-droid&theme=github-compact&hide_border=true" width="100%" alt="Contribution Graph" />
-</p>
-
----
 
 ## 🧩 Problem Solving & DSA
 
@@ -165,7 +153,7 @@ I actively practice Data Structures and Algorithms to improve my problem-solving
 
 - Coordinated technical activities and student initiatives.
 - Contributed to organizing a national-level hackathon in collaboration with IIT Bhubaneswar.
-- Helped organize an event involving 500+ participants over three days.
+- Helped organize an event involving 250+ participants over three days.
 - Gained experience in teamwork, event coordination and technical community building.
 
 ---
