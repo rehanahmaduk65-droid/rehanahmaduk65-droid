@@ -126,13 +126,13 @@ Here are some of the projects I've worked on across AI, software development, al
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rehanahmaduk65-droid&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rehanahmaduk65-droid&show_icons=true&hide_border=true&theme=transparent" height="180" alt="GitHub Statistics" />
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rehanahmaduk65-droid&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rehanahmaduk65-droid&theme=github-compact&hide_border=true" width="100%" alt="Contribution Graph" />
 </p>
 
 ---
